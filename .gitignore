@@ -1,0 +1,14 @@
+# env
+.env
+
+# postgres data
+pgdata/
+
+# go build
+/bin/
+/*.exe
+/*.out
+
+# ide
+.idea/
+.vscode/
